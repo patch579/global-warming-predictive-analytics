@@ -51,4 +51,4 @@ This repository contains an end-to-end Data Science and Data Engineering project
 ## Author
 
 * **Patricio Limon** - *Data Analyst & Researcher*
-* (www.linkedin.com/in/patricio-limón) | (mailto:patch579@gmail.com.com)
+* (www.linkedin.com/in/patriciolimon) | (mailto:patch579@gmail.com.com)
