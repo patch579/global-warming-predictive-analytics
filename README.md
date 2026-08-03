@@ -24,7 +24,6 @@ This repository contains an end-to-end Data Science and Data Engineering project
 
 ## Executive Dashboard Preview
 
-*(Uncomment and fix the relative path once you save your dashboard screenshots inside the folder)*
 ![Executive Dark-Mode Dashboard](./ClimateChange.png)
 
 > 💡 **Methodological Note:** The physical area under the predicted curve maps the cumulative debt of global pollution. Every year of corporate or political inaction expands this thermal volume exponentially.
